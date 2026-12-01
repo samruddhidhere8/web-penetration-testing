@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Educational Web Penetration Testing and Vulnerability Assessment project showcase.">
+  <title>WebShield | Web Penetration Testing Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">W</span> WebShield<span class="dot">.</span></a>
+    <nav><a href="#overview">Overview</a><a href="#methodology">Methodology</a><a href="#findings">Findings</a><a href="#recommendations">Mitigation</a></nav>
+    <a class="nav-cta" href="#report">Project Report ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="eyebrow"><span class="pulse"></span> CYBERSECURITY • EDUCATIONAL LAB</div>
+      <h1>Web Application<br><span>Penetration Testing</span></h1>
+      <p class="hero-copy">A structured security assessment project demonstrating how common web application weaknesses are identified, evaluated, documented, and mitigated in a controlled lab environment.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#findings">Explore findings <span>→</span></a>
+        <a class="button secondary" href="#methodology">View methodology</a>
+      </div>
+      <div class="hero-note"><span class="shield">◇</span> Demonstration data only · No live websites are scanned</div>
+      <div class="hero-card">
+        <div class="card-head"><span>ASSESSMENT SNAPSHOT</span><span class="status">LAB REPORT</span></div>
+        <div class="score-row"><div><div class="score">04</div><div class="score-label">Example test areas</div></div><div><div class="score">03</div><div class="score-label">Sample findings</div></div><div><div class="score">100%</div><div class="score-label">Controlled scope</div></div></div>
+        <div class="scan-line"><span></span></div>
+        <div class="card-foot"><span>Environment: Local training lab</span><span>Report: WS-001</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="methodology">
+      <div class="section-kicker">01 / APPROACH</div>
+      <div class="section-title-row"><h2>Assessment methodology</h2><p>A repeatable workflow based on security testing principles.</p></div>
+      <div class="steps">
+        <article><b>01</b><h3>Define scope</h3><p>Identify authorized lab assets, objectives, and testing boundaries before assessment.</p></article>
+        <article><b>02</b><h3>Reconnaissance</h3><p>Review application structure, input points, technologies, and exposed information.</p></article>
+        <article><b>03</b><h3>Test & validate</h3><p>Use safe test cases to examine authentication, input handling, and access controls.</p></article>
+        <article><b>04</b><h3>Report & fix</h3><p>Document evidence, assess risk, and recommend practical security improvements.</p></article>
+      </div>
+    </section>
+
+    <section class="section findings-section" id="findings">
+      <div class="section-kicker">02 / SAMPLE RESULTS</div>
+      <div class="section-title-row"><h2>Example security findings</h2><p>Illustrative findings for learning and reporting practice.</p></div>
+      <div class="finding-list">
+        <article class="finding"><div class="finding-icon">01</div><div class="finding-main"><div class="finding-meta"><span class="severity medium">MEDIUM · EXAMPLE</span><span>Input validation</span></div><h3>Insufficient input validation</h3><p>Untrusted form input may be accepted without adequate server-side validation.</p><details><summary>Recommended mitigation</summary><p>Validate input on the server, enforce allowlists where appropriate, normalize data, and encode output for its context.</p></details></div></article>
+        <article class="finding"><div class="finding-icon">02</div><div class="finding-main"><div class="finding-meta"><span class="severity high">HIGH · EXAMPLE</span><span>Authentication</span></div><h3>Weak password policy</h3><p>A weak password policy can increase the risk of account compromise.</p><details><summary>Recommended mitigation</summary><p>Apply suitable password controls, rate limiting, multi-factor authentication, and secure account recovery.</p></details></div></article>
+        <article class="finding"><div class="finding-icon">03</div><div class="finding-main"><div class="finding-meta"><span class="severity medium">MEDIUM · EXAMPLE</span><span>Security configuration</span></div><h3>Missing security headers</h3><p>Missing or misconfigured HTTP security headers can reduce browser-side protections.</p><details><summary>Recommended mitigation</summary><p>Configure headers such as Content-Security-Policy, X-Content-Type-Options, and an appropriate Strict-Transport-Security policy for HTTPS deployments.</p></details></div></article>
+      </div>
+      <p class="disclaimer">These are sample scenarios, not results from a real target or a completed live penetration test.</p>
+    </section>
+
+    <section class="section" id="recommendations">
+      <div class="section-kicker">03 / SECURITY BASELINE</div>
+      <div class="section-title-row"><h2>Practical recommendations</h2><p>Security should be built into the development lifecycle.</p></div>
+      <div class="recommend-grid">
+        <div><span>01</span><h3>Validate every input</h3><p>Use server-side validation and context-aware output encoding.</p></div>
+        <div><span>02</span><h3>Protect user accounts</h3><p>Use MFA, secure session handling, and login rate limits.</p></div>
+        <div><span>03</span><h3>Harden configuration</h3><p>Keep dependencies updated and remove unnecessary services and debug output.</p></div>
+        <div><span>04</span><h3>Retest after fixes</h3><p>Verify remediation and maintain a clear record of security changes.</p></div>
+      </div>
+    </section>
+
+    <section class="report-banner" id="report">
+      <div><div class="section-kicker">PROJECT DELIVERABLE</div><h2>Test responsibly.<br>Report clearly. Improve security.</h2><p>Educational project showcase for web security fundamentals and vulnerability assessment documentation.</p></div>
+      <div class="report-stamp"><span>WEB</span><strong>SECURITY</strong><span>ASSESSMENT LAB</span><i>WS / 001</i></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">W</span> WebShield<span class="dot">.</span></a><span>Student project · Educational use only</span><a href="#overview">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
